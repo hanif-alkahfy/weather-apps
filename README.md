@@ -81,8 +81,8 @@ Make sure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/weather-app.git
-   cd weather-app
+   git clone https://github.com/hanif-alkahfy/weather-apps.git
+   cd weather-apps
    ```
 
 2. **Install Backend Dependencies**
@@ -693,9 +693,9 @@ SOFTWARE.
 
 ## 👥 Authors
 
-- **Your Name** - *Initial work* - [YourGitHub](https://github.com/yourusername)
+- **Hanif Alkahfy** - *Initial work* - [hanif-alkahfy](https://github.com/hanif-alkahfy)
 
-See also the list of [contributors](https://github.com/yourusername/weather-app/contributors) who participated in this project.
+See also the list of [contributors](https://github.com/hanif-alkahfy/weather-app/contributors) who participated in this project.
 
 ## 🙏 Acknowledgments
 
@@ -708,10 +708,10 @@ See also the list of [contributors](https://github.com/yourusername/weather-app/
 ---
 
 <div align="center">
-  <p>Made with ❤️ by Your Name</p>
+  <p>Made with ❤️ by Hannif Alkahfy</p>
   <p>
-    <a href="https://github.com/yourusername">GitHub</a> •
-    <a href="https://linkedin.com/in/yourprofile">LinkedIn</a> •
+    <a href="https://github.com/hanif-alkahfy">GitHub</a> •
+    <a href="https://linkedin.com/in/hanifalkahfy">LinkedIn</a> •
     <a href="https://yourwebsite.com">Website</a>
   </p>
 </div>
